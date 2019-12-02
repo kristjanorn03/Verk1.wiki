@@ -8,7 +8,7 @@
 ### spurning 5.3 
 1. segir arduino-inu hversu hratt það á að ferðast. 9600 bits á sekúndu. hækkar og lækkar hraðann á kvikindinu.
 ### spurning 5.4 
-1.þá birtir hún bara tölur frá því bili þrátt fyrir að það gæti farið í hærra en 255.
+1. þá birtir hún bara tölur frá því bili þrátt fyrir að það gæti farið í hærra en 255.
 ### spurning 5.5 
 1. 
 2.

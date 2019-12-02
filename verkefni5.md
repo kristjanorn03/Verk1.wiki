@@ -1,4 +1,4 @@
-**spurning 5.1** :
+##**spurning 5.1** :
 * þá logar ljósið alltaf
 * til að fá örugglega low á pinnan og til að láta strauminn fara í gegnum viðnámið.
 * if (buttonState == 0) í staðinn fyrir if (buttonState == 1) 

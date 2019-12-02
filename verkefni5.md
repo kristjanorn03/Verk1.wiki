@@ -10,8 +10,8 @@
 ### spurning 5.4 
 1. þá birtir hún bara tölur frá því bili þrátt fyrir að það gæti farið í hærra en 255.
 ### spurning 5.5 
-1. 
-2.
+1. Ef að maður ætlar að breyta kóðanum þannig að serial monitor sýni bara cm þá tekur maður bara inches út og þá koma bara cm.
+2. Timeout í fallinu er fyrir hvað púlsinn bíður í margar micro sek áður en hann fer af stað.
 ### spurning 5.6 
 1.
 2.

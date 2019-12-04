@@ -1,4 +1,5 @@
 ### **spurning 5.1** 
+* [Verkefni 'a youtube](https://youtu.be/EFzMO-F4lbg)
 1. þá logar ljósið alltaf
 2. til að fá örugglega low á pinnan og til að láta strauminn fara í gegnum viðnámið.
 3. if (buttonState == 0) í staðinn fyrir if (buttonState == 1) 

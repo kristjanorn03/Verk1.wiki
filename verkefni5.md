@@ -13,8 +13,8 @@
 1. Ef að maður ætlar að breyta kóðanum þannig að serial monitor sýni bara cm þá tekur maður bara inches út og þá koma bara cm.
 2. Timeout í fallinu er fyrir hvað púlsinn bíður í margar micro sek áður en hann fer af stað.
 ### spurning 5.6 
-1.
-2.
+1.  Rafþéttir eða capacitor er notaður til þess að rafrásin geti gengið í eitthvern tíma þótt hún missi tengingu við rafmagn. Rafþéttirinn hleður í sig rafmagni á meðan rásin er tengd og geymir það svo þar til það er notað í rafrásina. Það sem ber að varast þegar verið er að nota rafþéttir er að maður getur fengið straum frá honum ef maður fiktar of mikið í honum.
+2. Servo mótorar eru þannig byggðir að þeir geta einungis færst á bilinu 0-180 gráður og þeir snúast ekki áfram og áfram heldur færast þeir á ákveðinn stað og halda sig þar.
 ### spurning 5.7 
 1.
 2.
